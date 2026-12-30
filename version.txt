@@ -1,3 +1,3 @@
-version=1.0.15
-url=https://raw.githubusercontent.com/R3nzTheCodeG0D/games/main/cat_kid.exe
-sha256=A7048B2BDE9D3350F19881F57B83285CE16C0D1C40EF3EA03BC9172F7EC9908E
+version=1.0.16
+url=https://raw.githubusercontent.com/R3nzTheCodeG0D/games/main/sigmarcel.exe
+sha256=5C49DE8541F1938830AD4390AAA298D6B2F1ADFF07F09C27ABD9F27EA283E65B
